@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+body {
+  min-height: 100vh;
+  background: #333;
+  background-size: 300% 300%;
+  animation: gradientFlow 10s ease infinite;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+  padding: 50px 20px;
+  
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.title {
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  color:black;
+  margin-bottom: 60px;
+  
+  letter-spacing: 2px;
+}
+
+
+.typing {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 5px solid #fff;
+  animation: typing 4s steps(30) 1s 1 normal both, blink 0.5s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+.container{
+    width: 500px;
+    background: whitesmoke;
+    border-radius: 12px;
+    box-shadow: 4px 5px 4px white;
+}
+.container form{
+    width: 100%;
+    padding: 0 3%;
+}
+.container form .input-data{
+    width: 100%;
+    margin-bottom: 10px;
+}
+.container form .input-data label{
+    font-size: 15px;
+    font-weight: 450;
+}
+.container form .input-data input{
+    width: 100%;
+    margin-top: 5px;
+    padding: 8px;
+    border: 2px solid #444;
+    outline: none;
+}
+.container form button{
+    width: 100%;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    padding: 10px;
+    background: #333;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    border-radius: 9px;
+}
+.container .result{
+    width: 100%;
+    padding: 0 3%;
+    transition: all ease-in 0.2s;
+}
+.container .result p{
+    font-size: 20px;
+    margin-bottom: 5px;
+    text-align: start;
+}
+.container .result p span{
+    font-weight: 600;
+
+}
